@@ -1,1 +1,4 @@
+python-dotenv
+cryptography
+booktype
 Flask~=3.1.2
