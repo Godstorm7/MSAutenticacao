@@ -90,7 +90,7 @@ def login():
         now_dt = datetime.now()
         if locked_until and now_dt < locked_until:
             remaining = int((locked_until - now_dt).total_seconds() // 60) + 1
-            return jsonify({"message": f"Conta bloqueada. Tente novamente em {remaining} minuto(s)"}), 403
+            return jsonify({"message": f"Conta bloqueada. Tente novamente em {remaining} minuto(s)"}), 429
 
 
         if password != user['password']:
